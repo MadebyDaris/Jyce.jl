@@ -55,7 +55,6 @@ settings = (;
         "Examples" => "examples.md",
         "API reference" => "api.md",
         "Migrating from 0.1" => "migration.md",
-        "Roadmap" => "roadmap.md",
     ],
     checkdocs = :exports,
     doctest = true,

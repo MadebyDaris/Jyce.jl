@@ -97,7 +97,6 @@ julia --project=docs docs/make.jl
 | [Verilog-A plugins](docs/src/manual/plugins.md) | compiled device models |
 | [Plotting](docs/src/manual/plotting.md) | recipes and ready-made figures |
 | [Migrating from 0.1](docs/src/migration.md) | old names to new ones |
-| [Roadmap](docs/src/roadmap.md) | where this could go next |
 
 ## Examples
 
@@ -232,7 +231,6 @@ julia --project=docs docs/make.jl
 | [Verilog-A plugins](docs/src/manual/plugins.md) | compiled device models |
 | [Plotting](docs/src/manual/plotting.md) | recipes and ready-made figures |
 | [Migrating from 0.1](docs/src/migration.md) | old names to new ones |
-| [Roadmap](docs/src/roadmap.md) | where this could go next |
 
 ## Examples
 

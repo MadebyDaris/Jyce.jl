@@ -46,7 +46,7 @@ Pages = ["installation.md", "getting_started.md",
          "manual/circuits.md", "manual/analyses.md", "manual/running.md",
          "manual/results.md", "manual/sweeps.md", "manual/netlists.md",
          "manual/plugins.md", "manual/plotting.md",
-         "examples.md", "api.md", "migration.md", "roadmap.md"]
+         "examples.md", "api.md", "migration.md"]
 Depth = 2
 ```
 
